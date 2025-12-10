@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+import logo from './logo192.png';
 import './App.css';
 
 function App() {
@@ -30,7 +30,7 @@ function App() {
                       fontSize: '18px',
                       color: '#007bff',
                   }}>
-                      Or talk to us on
+                      Or talk to us on &nbsp &nbsp
                       <a
                           href="tel:+919800189595"
                           style={{
