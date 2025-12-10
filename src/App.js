@@ -30,7 +30,7 @@ function App() {
                       fontSize: '18px',
                       color: '#007bff',
                   }}>
-                      Or talk to us on &nbsp &nbsp
+                      Or Talk to us on
                       <a
                           href="tel:+919800189595"
                           style={{
